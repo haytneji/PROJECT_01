@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nova Bank Platform Status Report</title>
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <main class="report-shell">
+      <header class="report-header">
+        <div>
+          <p class="eyebrow">Live operations dashboard</p>
+          <h1>Nova Bank Platform Status Report</h1>
+          <p class="summary">
+            Consolidated from Replit workspace updates into a deployment-ready online status
+            platform for platform health, incident readiness, infrastructure performance,
+            and customer-facing availability.
+          </p>
+        </div>
+        <aside class="status-card" aria-label="Overall system status">
+          <span class="status-pill">Operational</span>
+          <strong>99.99%</strong>
+          <span>30-day uptime</span>
+          <small>Last updated: July 13, 2026 at 17:15 UTC</small>
+          <dl class="card-details">
+            <div>
+              <dt>Coverage</dt>
+              <dd>Online banking, mobile apps, payment rails, cards, support tooling, fraud review, and deployment checks.</dd>
+            </div>
+            <div>
+              <dt>Current message</dt>
+              <dd>Core banking systems are available, with wire-transfer volume under active monitoring.</dd>
+            </div>
+          </dl>
+        </aside>
+      </header>
+
+      <section class="metrics" aria-label="Key platform metrics">
+        <article>
+          <span>API latency</span>
+          <strong>82ms</strong>
+          <small>p95 across public banking APIs</small>
+          <p>Measured from authenticated dashboard, account summary, transfer quote, and card-control API calls.</p>
+          <dl class="card-details">
+            <div><dt>Window</dt><dd>Last 15 minutes</dd></div>
+            <div><dt>Source</dt><dd>Edge telemetry and API gateway traces</dd></div>
+            <div><dt>Threshold</dt><dd>Healthy below 150ms p95</dd></div>
+          </dl>
+        </article>
+        <article>
+          <span>Payment success</span>
+          <strong>99.8%</strong>
+          <small>ACH, card, and instant transfer rails</small>
+          <p>Includes settled payment attempts and approved authorizations across consumer and business accounts.</p>
+          <dl class="card-details">
+            <div><dt>Window</dt><dd>Rolling 24 hours</dd></div>
+            <div><dt>Included</dt><dd>ACH, debit, virtual cards, and instant transfers</dd></div>
+            <div><dt>Threshold</dt><dd>Healthy above 99.5%</dd></div>
+          </dl>
+        </article>
+        <article>
+          <span>Fraud review SLA</span>
+          <strong>3m 12s</strong>
+          <small>median queue resolution time</small>
+          <p>Tracks manual review queue speed for high-risk transfers, card alerts, and account-takeover signals.</p>
+          <dl class="card-details">
+            <div><dt>Window</dt><dd>Rolling 60 minutes</dd></div>
+            <div><dt>Team</dt><dd>Fraud operations level-one review</dd></div>
+            <div><dt>Threshold</dt><dd>Healthy below 5 minutes median</dd></div>
+          </dl>
+        </article>
+        <article>
+          <span>Mobile crash rate</span>
+          <strong>0.03%</strong>
+          <small>latest production app releases</small>
+          <p>Aggregated from iOS and Android production sessions after the most recent phased rollout.</p>
+          <dl class="card-details">
+            <div><dt>Window</dt><dd>Latest production release cohort</dd></div>
+            <div><dt>Platforms</dt><dd>iOS and Android</dd></div>
+            <div><dt>Threshold</dt><dd>Healthy below 0.10%</dd></div>
+          </dl>
+        </article>
+      </section>
+
+      <section class="panel-grid">
+        <article class="panel services-panel">
+          <div class="section-heading">
+            <p class="eyebrow">Service health</p>
+            <h2>Customer-facing systems</h2>
+          </div>
+          <div class="service-list">
+            <div>
+              <span class="dot good"></span>
+              <strong>Online Banking</strong>
+              <small>Operational</small>
+              <p>Login, balance views, statement downloads, account alerts, and profile management are available.</p>
+              <dl class="card-details">
+                <div><dt>Details</dt><dd>Channels: web dashboard and responsive web app.</dd></div>
+              </dl>
+            </div>
+            <div>
+              <span class="dot good"></span>
+              <strong>Mobile Apps</strong>
+              <small>Operational</small>
+              <p>Mobile check deposit, biometric sign-in, transfers, and card controls are working normally.</p>
+              <dl class="card-details">
+                <div><dt>Details</dt><dd>Channels: iOS, Android, push notifications, and secure device enrollment.</dd></div>
+              </dl>
+            </div>
+            <div>
+              <span class="dot good"></span>
+              <strong>Card Processing</strong>
+              <small>Operational</small>
+              <p>Debit authorization, virtual card issuance, card freeze, and dispute intake are fully available.</p>
+              <dl class="card-details">
+                <div><dt>Details</dt><dd>Coverage: in-store authorization, online authorization, card controls, and cardholder alerts.</dd></div>
+              </dl>
+            </div>
+            <div>
+              <span class="dot watch"></span>
+              <strong>Wire Transfers</strong>
+              <small>Monitoring elevated volume</small>
+              <p>Domestic wires are processing successfully while operations monitors higher-than-usual queue depth.</p>
+              <dl class="card-details">
+                <div><dt>Details</dt><dd>Action: operations is watching queue depth, completion time, and manual approval load.</dd></div>
+              </dl>
+            </div>
+            <div>
+              <span class="dot good"></span>
+              <strong>Customer Support Tools</strong>
+              <small>Operational</small>
+              <p>Agent console, secure messaging, callback scheduling, and case history search are online.</p>
+              <dl class="card-details">
+                <div><dt>Details</dt><dd>Coverage: support agents can view cases, respond to secure messages, and schedule callbacks.</dd></div>
+              </dl>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel incident-panel">
+          <div class="section-heading">
+            <p class="eyebrow">Incident posture</p>
+            <h2>No active incidents</h2>
+          </div>
+          <p>
+            The operations team is monitoring increased wire-transfer traffic after scheduled
+            maintenance completed successfully. No customer impact is currently observed.
+          </p>
+          <ul class="timeline">
+            <li>
+              <time>16:45 UTC</time>
+              Maintenance window closed and synthetic checks passed.
+            </li>
+            <li>
+              <time>16:58 UTC</time>
+              Wire-transfer queues entered elevated-volume monitoring.
+            </li>
+            <li>
+              <time>17:15 UTC</time>
+              Platform-wide status confirmed operational.
+            </li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="panel deployment-panel">
+        <div class="section-heading">
+          <p class="eyebrow">Final online platform</p>
+          <h2>Ready for Replit deployment.</h2>
+        </div>
+        <div class="deployment-grid">
+          <div>
+            <strong>Consolidated build</strong>
+            <p>All current status-report work is captured in a dependency-free static site that can run directly on Replit.</p>
+          </div>
+          <div>
+            <strong>Validated release</strong>
+            <p>The build check confirms required report content and responsive breakpoints before publishing.</p>
+          </div>
+          <div>
+            <strong>Online-ready start command</strong>
+            <p>Use the npm start script to serve the final platform on the host and port supplied by Replit.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel reliability-panel">
+        <div class="section-heading">
+          <p class="eyebrow">Reliability summary</p>
+          <h2>Production safeguards are healthy.</h2>
+        </div>
+        <div class="reliability-grid">
+          <div>
+            <strong>Redundant regions</strong>
+            <p>Primary and failover banking regions are synchronized and passing replication checks.</p>
+          </div>
+          <div>
+            <strong>Backups verified</strong>
+            <p>Encrypted ledgers and support systems completed scheduled restore validation.</p>
+          </div>
+          <div>
+            <strong>Security controls active</strong>
+            <p>Fraud monitoring, device risk scoring, and card controls are operating normally.</p>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <span>Nova Bank Operations Center</span>
+        <a href="mailto:status@novabank.example">status@novabank.example</a>
+      </footer>
+    </main>
+  </body>
+</html>
